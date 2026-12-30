@@ -1,0 +1,38 @@
+ .container{
+    border: 1px solid black;
+    padding: 10px;
+    width: 400px;
+    margin:20px auto;
+    font-family:"times new roman";
+
+}
+header{
+    display:block;
+    background-color:lightgray;
+    text-align:center;
+    padding:15px;
+    font-size:20px;
+}
+header span{
+    display:inline;
+    color:red;
+
+}
+.inline a {
+    display:inline-block;
+    background-color:lightblue;
+    text-decoration:none;
+    padding:5px;
+    margin:2px;
+}
+.block{
+    clear:both;
+}
+
+.block a {
+    float:left;
+    background-color:#90ee90;
+    text-decoration:none;
+    padding:5px;
+    margin:2px;
+}
