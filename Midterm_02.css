@@ -1,0 +1,88 @@
+
+body {
+    background-color: #f5f4f0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 65%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-top: 5px solid brown;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    color: #593b2e;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+fieldset legend {
+    color: brown !important;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background-color: #f8faf9;
+}
+
+small {
+    font-size: 10px;
+    color: #777;
+    margin-top: 3px;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+.btn {
+    text-align: center;
+    margin-top: 15px;
+}
+
+button {
+    background-color: #995735;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #e5e3dc;
+    color: black;
+}
+
+button:hover {
+    opacity: 0.85;
+}
