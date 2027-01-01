@@ -1,0 +1,168 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+
+header {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+nav {
+    background-color: #263b5e;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+
+.welcome {
+    background-color: #e8edf5;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.welcome h2 {
+    font-size: 32px;
+    color: #172b4d;
+}
+
+.welcome p {
+    font-size: 18px;
+}
+
+.shop-button {
+    display: inline-block;
+    background-color: orange;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.categories {
+    text-align: center;
+    padding: 30px;
+}
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.category:hover {
+    border-color: orange;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 30px;
+    background-color: #e8edf5;
+}
+
+.page-heading h2 {
+    color: #172b4d;
+    font-size: 30px;
+}
+
+
+.books-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.books-section h2 {
+    color: #172b4d;
+    margin-bottom: 30px;
+}
+
+.book-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+
+.book-card {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.book-card img {
+    width: 150px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.book-card h3 {
+    color: #172b4d;
+    min-height: 45px;
+}
+
+.book-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.book-card h4 {
+    color: #e67e00;
+    font-size: 20px;
+}
+
+.book-card button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.book-card button:hover {
+    background-color: darkorange;
+}
+
+.book-card:hover {
+    border-color: orange;
+}
+
+footer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
